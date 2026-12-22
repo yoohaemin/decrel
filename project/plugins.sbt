@@ -7,7 +7,7 @@ addSbtPlugin("org.scalameta"      % "sbt-scalafmt"                  % "2.6.2")
 addSbtPlugin("com.github.sbt"     % "sbt-ci-release"                % "1.12.1")
 addSbtPlugin("com.eed3si9n"       % "sbt-buildinfo"                 % "0.14.0")
 addSbtPlugin("org.scalameta"      % "sbt-mdoc"                      % "2.9.2")
-addSbtPlugin("com.github.sbt"     % "sbt-github-actions"            % "0.32.2")
+addSbtPlugin("com.github.sbt"     % "sbt-github-actions"            % "0.33.0")
 addSbtPlugin("de.heikoseeberger"  % "sbt-header"                    % "5.10.0")
 addSbtPlugin("io.chrisdavenport"  % "sbt-no-publish"                % "0.1.0")
 
